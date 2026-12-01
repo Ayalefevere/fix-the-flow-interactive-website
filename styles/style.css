@@ -1,0 +1,1004 @@
+:root {
+    --categorie-hover: #ECEBF1;
+}
+
+/* FULL PAGE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    line-height: 1.4;
+    overflow-x: hidden;
+    background-color: var(--light-accent);
+}
+
+main {
+    width: 80%;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    font-family: "Quantico", Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+
+
+/* HEADER */
+
+header {
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    border-bottom: 1px solid var(--color-neutral-normal);
+    padding-left: 10%;
+    padding-right: 10%;
+
+    @media (min-width: 1024px){
+        height: 100px;
+        border-bottom: 1px solid var(--color-neutral-normal);
+    }    
+}
+
+.leftheader {
+
+    .navdesktop {
+        display: none;
+    }
+
+    /* Dit is voordat het logo en navigatiemenu naast elkaar zit*/
+    @media (min-width: 1024px) {
+        display: flex;
+    }
+
+    img {
+        height: auto;
+        width: 50px;
+
+        @media (min-width: 1024px){
+            height: auto;
+            width: 80px;
+        }
+    }
+    
+    /* Voor de styling van de navigatie menu op desktop */
+    @media (min-width: 1024px) {
+    .navdesktop {
+        display: flex;
+        gap: 60px;
+        list-style: none;
+        align-items: center;
+    }
+    
+    .dropdown a, a:visited {
+        font-family: "Yrsa", 'Times New Roman', Times, serif;
+        text-decoration: none;
+        color: var(--dark-accent);
+        display: flex;
+        gap: 5px;
+        font-size: 16px;
+    }
+
+    .dropdown a:hover { 
+        text-decoration: underline;
+    }
+
+    svg {
+        fill: var(--dark-accent);
+    }
+    }
+}
+
+
+.rightheader {
+    display: flex;
+    gap: 20px;
+
+    @media (min-width: 1024px) {
+        align-items: center;
+        gap: 30px;
+    }    
+    
+    .headericon {
+        height: 25px;
+
+    &:hover {
+        transform: translateY(-2px); 
+        transition: transform 0.2s ease;
+    }  
+    }
+
+    .buttondesktop {
+    display: none;
+
+    @media (min-width: 1024px){
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--color-interactive-light);
+        color: var(--dark-accent);
+        width: 190px;
+        height: 55px;
+        font-size: 16px;
+        border: transparent;
+        text-decoration: none;
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
+        font-weight: bold;
+
+        &:hover, 
+        a:hover {
+            background-color: var(--dark-accent);
+            transition: background-color 0.5s ease;
+            color: var(--color-interactive-light);
+        }
+    } 
+    }
+}
+
+/* Hamburger menu icon op mobile */
+button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+
+    img {
+        width: 30px;
+    }
+
+    @media (min-width: 1024px){
+        display: none;
+    }
+}
+
+/* Zorgt ervoor dat de main geblurd word als er op hamburger menu is gedrukt dus als navigatie open is */
+body:has(nav.is-open) main {
+    filter: blur(5px);          
+    transition: filter 0.3s ease;
+    pointer-events: none; 
+}
+
+/* Navigatiemenu op mobile */
+nav {
+    background-color: var(--dark-accent);
+    position: fixed;
+    left: 120px;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    padding-left: 40px;
+
+    height: 530px;
+    z-index: 1;
+    
+    translate: 100% 0%;
+    transition: translate .3s;
+
+    &.is-open {
+        translate: 0% 0%;
+    }
+
+    .sluit-button {
+        padding-top: 20px;
+        cursor: pointer;
+        position: relative;
+        left: 70%;
+
+        img {
+            width: 25px;
+            height: auto;
+        }
+    }
+
+    .button {
+        display: block;
+        width: 180px;
+        height: 55px;
+        background-color: var(--color-interactive-light);
+        padding: 1em;
+        text-decoration: none;
+        text-align: center;
+        color: var(--dark-accent);
+        cursor: pointer;
+        margin-top: 30px;
+        font-size: 16px;
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
+        font-weight: 700;
+
+        &:hover {
+            color: var(--color-neutral-light);
+            background-color: var(--color-interactive-dark);
+        }
+    }
+
+    .onderwerp {
+        display: flex;
+        flex-direction: column;
+
+        .kopje {
+            font-family: "Quantico", Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color: var(--color-interactive-light);
+            margin-bottom: 0;
+            margin-top: 20px;
+            font-size: 20px;
+        }
+
+        .tussenkopje {
+            color: var(--color-neutral-light);
+            font-weight: normal;
+            font-family: "Quantico", Arial, Helvetica, sans-serif;
+        }
+
+        a, a:visited {
+            text-decoration: none;
+            font-size: 20px;
+            font-family: "Quantico", Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            text-align: start;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+/* MAIN */
+
+/* Tijdelijk voor op de home pagina */
+.tijdelijk, .tijdelijk:visited {
+    font-family: "Yrsa", 'Times New Roman', Times, serif;
+    color: var(--dark-accent);
+    text-decoration: underline;
+    font-size: 16px;
+}
+
+/* Dit is voor het stukje met de pagina's bovenaan */
+.paginas {
+    font-family: "Yrsa", 'Times New Roman', Times, serif;
+    margin-top: 50px;
+    font-size: 16px;
+    color: var(--dark-accent);
+
+    a, a:visited {
+        font-family: "Yrsa", 'Times New Roman', Times, serif;
+        color: var(--dark-accent);
+        text-decoration: none;
+        font-size: 16px;
+
+        &:hover {
+            color: var(--dark-accent);
+            text-decoration: underline;
+            text-decoration-color: var(--dark-accent);
+        }
+
+        &:focus-visible {
+            color: var(--color-interactive-light);
+            outline:none;
+        }
+    }    
+
+    /* Voor de huidige pagina waar je op kijkt */
+    .pageactive {
+        font-family: "Yrsa", 'Times New Roman', Times, serif;
+        color: var(--dark-accent);
+        font-weight: bold;
+    }
+}
+
+h1 {
+    margin: 50px 0;
+    color: var(--dark-accent);
+    font-weight: bold;
+    text-wrap: balance;
+
+    @media (min-width: 1024px) {
+        font-size: 48px;
+    }
+}
+
+/* Dit is voor de hele search balk */
+.search {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    border: 1px solid var(--dark-accent);
+
+    /* Dit is de zoekbalk waar je kunt typen */
+    input, label {
+        font-size: 18px;
+        outline: none;
+        border: none;
+        flex-grow:1;
+        background-color: var(--light-accent);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        color: var(--dark-accent);
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
+        font-weight: 700;
+
+        @media (min-width: 1024px) {
+            font-size: 20px;
+        }   
+    }
+
+   input[type="search"] {
+        color: var(--dark-accent);
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
+        font-weight: 100;
+        margin-left: 5px;
+    } 
+
+    .searchicon2 {
+        width: auto;
+        height: 20px;
+
+        @media (min-width: 1024px) {
+            width: auto;
+            height: 25px;
+        }    
+    }
+
+    .fotosearch {
+        width: auto;
+        height: 20px;
+
+        @media (min-width: 1024px) {
+            width: auto;
+            height: 25px;
+        }
+    }
+}
+
+/* Filters layout op desktop */
+.filtersdesktop {
+    display: none;
+
+    @media (min-width: 1024px) {
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 50px;
+        column-gap: 80px;
+        row-gap: 40px;
+        margin-left: 20px;
+    }
+}
+
+    /* Design van de filters onderwerpen zelf op mobile en desktop */
+    .categorie0 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        width: 70px;
+        height: auto;
+
+        img {
+            width: 70px;
+            height: 70px;
+
+            @media (min-width: 1024px) {
+                width: 90px;
+                height: 90px;
+            }
+        }
+        
+        span {
+            color: var(--dark-accent);
+            font-size: 14px;
+            font-family: "Yrsa", 'Times New Roman', Times, serif;
+
+            @media (min-width: 1024px) {
+                font-size: 16px;
+            }
+        }
+
+        a, a:visited {
+            text-decoration: none;
+            font-size: 13px;
+            text-align: center;
+            justify-items: center;
+            border: 1px solid transparent;
+            padding: 10px;
+        }
+
+        a:hover {
+            transform: translateY(-2px); 
+            transition: transform 0.2s ease;
+            border: 1px solid var(--lightdark-accent);
+            border-radius: 5%;
+            padding: 10px;
+        }
+    }
+    
+
+        /* Dit is de styling voor de tekst underline van alle tekenmethodes in de filters */        
+        .categorietekst:hover {
+            text-decoration: underline;
+            text-decoration-thickness: 1.5px;
+        }
+
+        .categorie0:nth-of-type(1) a span {
+            text-decoration-color: var(--color-interactive-light);
+        }
+
+        .categorie0:nth-of-type(2) a span {
+            text-decoration-color: var(--color-interactive-light);
+        }
+
+        .categorie0:nth-of-type(3) a span {
+            text-decoration-color: var(--color-theme-01-dark);
+        }
+
+        .categorie0:nth-of-type(4) a span {
+            text-decoration-color: var(--color-theme-02-dark);
+        }
+
+        .categorie0:nth-of-type(5) a span {
+            text-decoration-color: var(--color-theme-03-dark);
+        }
+
+        .categorie0:nth-of-type(6) a span {
+            text-decoration-color: var(--color-theme-04-dark);
+        }
+
+        .categorie0:nth-of-type(7) a span {
+            text-decoration-color: var(--color-theme-05-dark);
+        }
+
+        .categorie0:nth-of-type(8) a span {
+            text-decoration-color: var(--color-theme-06-dark);
+        }
+    
+
+    /* Dit is blok voor de tekenmethode  */
+    .tekenmethodeblok {
+        margin-top: 50px;
+        
+        /* Dit is voor de titels van de methodes blok */
+        .tekenmethodetitel {
+            color: var(--color-neutral-light);
+            font-size: 18px;
+            width: 100%;
+            height: 40px;
+            display: flex;
+            align-items: center;    
+            justify-content: left;
+            padding-left: 10px;  
+
+            @media (min-width: 1024px){
+                font-size: 24px;
+                height: 50px;
+                padding-left: 20px; 
+            }
+        }  
+
+        .categoriedeel {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 10px;
+            row-gap: 20px;
+            align-items: start;
+
+            @media (min-width: 1024px){
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                column-gap: 20px;
+                row-gap: 30px;
+            }
+
+        p {
+            padding: 20px;
+            margin: 0;
+            color: var(--color-neutral-light);
+            width: 100%;
+            height: 150px;
+            display: flex;
+            text-align: center;
+            align-items: center;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+
+            @media (min-width: 1024px){
+                justify-content: center;
+                height: 290px;
+                font-size: 20px;
+                margin-bottom: 0px;
+                padding: 50px;
+            }
+        }
+
+        .turquoise {
+            background-color: var(--color-theme-01-dark);
+        }
+
+        .red {
+            background-color: var(--color-theme-02-dark);
+        }
+        }
+
+        .onderdeel {
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            border-bottom: 4px solid transparent;
+
+            &:hover:not(.geenhover) {
+               background-color: var(--categorie-hover);
+               border-bottom: 4px solid var(--color-interactive-light);
+            }
+
+            iframe {
+                width: 100%;
+                aspect-ratio: 2/1;
+                margin-bottom: 20px;
+            }
+
+            img {
+                width: 100%;
+                aspect-ratio: 1/1;
+                object-fit: contain;
+                border: 3px solid var(--dark-accent);
+                mix-blend-mode: multiply;
+
+                @media (min-width: 1024px) {
+                    aspect-ratio: 9/8;        
+                }
+            }
+
+            h3 {
+                margin-top:5px;
+                margin-bottom:10px;
+                color: var(--dark-accent);
+                text-align: start;
+                font-size: 16px;
+                font-weight: bold;
+                hyphens: auto;
+
+                @media (min-width: 1024px){
+                    font-size: 20px;
+                }
+            }
+        }
+    }
+
+        .tekenmethodeblok:nth-of-type(1) .tekenmethodetitel {
+            background-color: var(--color-theme-01-dark);
+            margin-top: 50px;
+        }
+
+       .tekenmethodeblok:nth-of-type(2) .tekenmethodetitel {
+            background-color: var(--color-theme-02-dark);
+            margin-top: 50px;
+
+            @media (min-width: 1024px){
+                margin-top: 100px;
+            }
+        }
+
+        .tekenmethodeblok:nth-of-type(1) iframe {
+            border: 3px solid var(--color-theme-01-dark);
+        }
+
+        .tekenmethodeblok:nth-of-type(2) iframe {
+            border: 3px solid var(--color-theme-02-dark);
+        }
+
+        .onderdeel:nth-child(7) {
+            grid-column: 1 / -1;
+
+            @media (min-width: 1024px){
+                grid-column: 3 / -1;
+                grid-row: span 2;
+
+                img {
+                    aspect-ratio: 1/1;
+                }
+            }
+        }
+
+        .onderdeel:nth-child(10) {
+            grid-column: 1 / -1;   
+
+            @media (min-width: 1024px){
+                grid-column: 1 / 3;
+            }            
+        }
+
+        .onderdeel:nth-child(19) {
+            grid-column: 1 / -1;     
+            
+            @media (min-width: 1024px){
+                grid-column: 1 / 3;
+                grid-row: 6 / 8; 
+
+                img {
+                    aspect-ratio: 1/1;             
+                }            
+            }
+        }
+
+        .onderdeel:nth-child(22) {
+            grid-column: 1 / 3;          
+            
+            @media (min-width: 1024px){
+                grid-column: 3 / -1;
+                grid-row: 8 / 9;
+            }               
+        }
+
+        .onderdeel:nth-child(31) {
+            grid-column: 1 / -1; 
+
+            @media (min-width: 1024px){
+                grid-column: 3 / -1;
+                grid-row: span 2;
+
+                img {
+                    aspect-ratio: 1/1;
+                }           
+            }            
+        }
+
+        .onderdeel:nth-child(34) {
+        grid-column: 1 / -1;       
+        
+            @media (min-width: 1024px){
+                grid-column: 1 / 3;
+            }           
+        }
+
+        .onderdeel:nth-child(43) {
+            grid-column: 1 / -1;  
+            
+            @media (min-width: 1024px){
+                grid-column: 1 / 3;
+                grid-row: 14 / 16;
+
+                img {
+                    aspect-ratio: 1/1;
+                }           
+            }            
+        }    
+
+        .onderdeel:nth-child(45) {           
+            @media (min-width: 1024px){
+                grid-column: 2 / 3;
+                grid-row: 16 / 17;
+            }           
+        }         
+
+        .onderdeel:nth-child(46) {
+            grid-column: 1 / -1;         
+        
+            @media (min-width: 1024px){
+                grid-column: 3 / -1;
+                grid-row: 16 / 17;
+            }           
+        }
+
+    /* Ga ik waarschijnlijk NIET gebruiken dus daarom verborgen  */
+    /* Dit is de paginanummering zodat je naar meer methodes kan switchen        */
+    .paginanummer ul {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 0;
+        margin-top: 50px;
+        width: 100%;
+        list-style: none;
+        font-size: 16px;
+    
+        /* Dit is voor de link dat je naar een andere pagina kan */
+        a, a:visited {
+            text-decoration: none;
+            color: var(--dark-accent);
+            font-size: 16px;
+
+            &:hover {
+                color: var(--dark-accent);
+                text-decoration: underline;
+                text-decoration-color: var(--dark-accent);
+                text-underline-offset: 1px;
+            }
+        }        
+
+        /* Voor de active pagina waar je nu op zit */
+        .activepage {
+            color:var(--dark-accent);
+            font-weight: bold;
+        }
+    }
+
+/* Zorgt ervoor dat de main geblurd word als er op filter icon is gedrukt dus als filters open is */
+body:has(:popover-open) main {
+  filter: blur(10px);
+  transition: filter 0.3s ease;
+  pointer-events: none;
+}
+
+body:has(:popover-open) {
+  overflow: hidden;
+}
+
+/* Filter button voor op de mobile */
+.filtericon {
+    width: 70px;
+    height: 70px;
+    background-color: var(--dark-accent);
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: auto;
+    cursor: pointer;
+    position: sticky;
+    bottom: 3%;
+
+    @media (min-width: 1024px) {
+        display: none;
+    }
+
+    &:hover {
+    transform: translateY(-2px); 
+    transition: transform 0.2s ease;
+    }
+
+    img {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* Filters layout voor op de mobile */
+#filter {
+    border: 1px solid var(--color-neutral-normal);
+    padding: 30px 50px 50px;
+    z-index: 1;
+    position: fixed;
+    inset: 8% 0 0 0;
+    width: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    .close-button {
+        position: relative;
+        left: 90%;
+        cursor: pointer;
+        margin-bottom: 30px;
+
+        img {
+            width: 25px;
+            height: auto;
+        }
+    }
+
+    /* Filters popover grid op mobile */
+    .filters {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: var(--dark-accent);
+    margin-top: 50px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+
+    @media (min-width: 1024px){
+        padding-top: 100px;
+        margin-top: 100px;
+    }
+
+    /* Dit is de bovenkant van de footer met logo en social icons */
+    .footerbovenkant {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    @media (min-width: 1024px){
+        position: absolute;
+        left: 200px;
+        row-gap: 10px;
+    }
+
+    .logo {
+        width: 155px;
+        
+        @media (min-width: 1024px){
+            width: 160px;
+        }
+    }
+
+    .social-icons {
+        margin-top: 20px;
+        display: flex;
+        gap: 20px;
+        padding: 0;
+
+        li {
+            list-style: none;
+        }
+
+        a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--color-neutral-light);
+        border-radius: 50px;
+        width: 45px;
+        height: 45px;
+
+        img {
+            width:25px;
+            height: 25px;
+        }
+        }
+    }
+    }
+
+    /* Het menu in de footer op mobile       */
+    .menufooter {
+        display: flex;
+        flex-direction: column;
+        margin: 50px auto;
+        gap: 30px;
+        box-sizing: border-box;
+        cursor: pointer;
+        width: 80%;
+
+        @media (min-width: 1024px) {
+            display: none;
+        }
+
+        summary {
+            color: var(--color-interactive-light);
+            font-size: 24px;
+            font-weight: bold;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+
+            &:hover {
+                color: var(--color-interactive-dark);
+            }
+
+            .koppie, .koppie:visited {
+                color: var(--color-interactive-light);
+                font-size: 24px;     
+                font-family: "Quantico", Arial, Helvetica, sans-serif;
+            }
+
+            .icon-close {
+                fill: var(--color-interactive-light);
+                width: 25px;
+                height: auto;
+            }
+
+            .icon-open {
+                transform: rotate(180deg);
+                fill: var(--color-interactive-light);
+                width: 25px;
+                height: auto;                
+                display: none;
+            }
+        }
+
+        details[open] .icon-close {
+            display: none;
+        }
+
+        details[open] .icon-open {
+            display: block;
+        }
+
+        a, a:visited {
+            color: var(--color-neutral-light);
+            text-decoration: none;
+            font-size: 16px;
+            font-family: "Yrsa", 'Times New Roman', Times, serif;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }      
+
+    /* Het menu in de footer op desktop       */
+    .menufooterdesktop {
+    display: none;
+
+    @media (min-width: 1024px) {
+        display: flex;
+        gap: 100px;
+        position: absolute;
+        right: 200px;
+
+        h2 {
+            color: var(--color-interactive-light);
+            font-size: 24px;
+
+            .kop, .kop:visited {
+                font-family: "Quantico", Arial, Helvetica, sans-serif;
+                color: var(--color-interactive-light);
+                font-size: 24px;
+            }
+        }
+
+        a, a:visited {
+            text-decoration: none;
+            color: var(--color-neutral-light);
+            font-size: 16px;
+            font-family: "Yrsa", 'Times New Roman', Times, serif;
+
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+    }
+
+    .footerend {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        color: var(--color-neutral-light);
+
+            @media (min-width: 1024px){
+                width: 75%;
+                margin: 0 auto;
+                margin-top: 350px;
+                display: flex;
+                justify-content: space-between;
+            }        
+
+        p {
+            white-space: pre-line;
+            font-family: "Yrsa", 'Times New Roman', Times, serif;
+
+        @media (min-width: 1024px) {
+                white-space: normal;
+            }            
+        }  
+
+        /* Voor de onderste 3 stukjes tekst - linkjes */
+        .ondermenu {
+        list-style: none;
+        display: flex;
+        gap: 50px;
+        list-style: none;
+        padding-left: 0;
+        margin-left: 0;
+
+        a, a:visited {
+            text-decoration: none;
+            color: var(--color-neutral-light);
+            font-size: 16px;
+            font-family: "Yrsa", 'Times New Roman', Times, serif;
+
+            &:hover{
+                text-decoration: underline;
+            }
+        }
+        }
+    }
+}
+
+
