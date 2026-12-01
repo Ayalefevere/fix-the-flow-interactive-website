@@ -250,10 +250,15 @@ nav {
 
 /* Tijdelijk voor op de home pagina */
 .tijdelijk, .tijdelijk:visited {
+    display: none;
+
+    @media (min-width: 1024px) {
+    display: block;
     font-family: "Yrsa", 'Times New Roman', Times, serif;
     color: var(--dark-accent);
     text-decoration: underline;
     font-size: 16px;
+    }
 }
 
 /* Dit is voor het stukje met de pagina's bovenaan */
