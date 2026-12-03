@@ -512,7 +512,7 @@ h1 {
 
             @media (min-width: 1024px){
                 grid-template-columns: 1fr 1fr 1fr 1fr;
-                column-gap: 20px;
+                column-gap: 30px;
                 row-gap: 30px;
             }
 
