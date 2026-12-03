@@ -383,7 +383,6 @@ h1 {
         flex-wrap: wrap;
         margin-top: 50px;
         column-gap: 80px;
-        row-gap: 40px;
         margin-left: 20px;
     }
 }
