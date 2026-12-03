@@ -165,6 +165,24 @@ body:has(nav.is-open) main {
     pointer-events: none; 
 }
 
+/* Zorgt ervoor de sluit button voor hamburger menu niet zichtbaar is, maar als nav open is, dan is die zichtbaar en hamburger menu icon is dan verborgen */
+.sluit-button {
+    display: none;
+
+    img {
+        width: 25px;
+        height: auto;
+    }
+}
+
+body:has(nav.is-open) .sluit-button {
+  display: block;
+}
+
+body:has(nav.is-open) button {
+  display: none;
+}
+
 /* Navigatiemenu op mobile */
 nav {
     background-color: var(--dark-accent);
