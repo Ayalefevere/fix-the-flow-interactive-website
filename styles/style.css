@@ -777,7 +777,7 @@ body:has(:popover-open) {
 /* Filters layout voor op de mobile */
 #filter {
     border: 1px solid var(--color-neutral-normal);
-    padding: 2em 3em 3em 3em;
+    padding: 2em 3em;
     z-index: 1;
     position: fixed;
     inset: 9% 0 0 0;
