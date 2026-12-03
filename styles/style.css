@@ -181,19 +181,7 @@ nav {
     &.is-open {
         translate: 0% 0%;
     }
-
-    .sluit-button {
-        padding-top: 20px;
-        cursor: pointer;
-        position: relative;
-        left: 70%;
-
-        img {
-            width: 25px;
-            height: auto;
-        }
-    }
-
+    
     .button {
         display: block;
         width: 180px;
