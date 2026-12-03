@@ -1,30 +1,32 @@
 
-var openButton = document.querySelector("button");
 
-openButton.onclick = openMenu;
-
-function openMenu() {  
-  var deNav = document.querySelector("nav");
-  deNav.classList.add("is-open");
-}
+// Dit is voor het openen van de navigatiemenu op mobile
 
 
+// 1. Selecteer de button waarmee ik mijn navigatiemenu open
+const button = document.querySelector('button')
 
-var sluitButton = document.querySelector("nav button");
+// 2. Iemand klikt op de hamburger menu button
+button.addEventListener('click', function() {
 
-sluitButton.onclick = sluitMenu;
-
-function sluitMenu() {
-  var deNav = document.querySelector("nav");
-  deNav.classList.remove("is-open");
-}
+// 3. De class van mijn <nav> verandert zodat de navigatiemenu zichtbaar wordt
+    document.querySelector('nav').classList.add('is-open')
+})
 
 
-window.onkeydown = handleKeydown;
+// Dit is voor het sluiten van de navigatiemenu op mobile
 
-function handleKeydown(event) {
-  if (event.key == "Escape") {
-    var deNav = document.querySelector("nav");
-    deNav.classList.remove("is-open");
-  }
-}
+// 1. Selecteer de button waarmee ik mijn navigatiemenu dicht doe
+const sluitbutton = document.querySelector('.sluit-button')
+
+// 2. Iemand klikt op de sluiten button
+sluitbutton.addEventListener('click', function() {
+
+// 3. De class van mijn <nav> verandert zodat de navigatiemenu weer verborgen wordt
+    document.querySelector('nav').classList.remove('is-open')
+})
+
+
+
+// Even checken of het werkt zoals de button
+console.log()
