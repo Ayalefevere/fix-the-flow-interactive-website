@@ -146,9 +146,11 @@ button {
     border: none;
     cursor: pointer;
     padding: 0;
+    display: block;
 
     img {
         width: 30px;
+        height: 25px;
     }
 
     @media (min-width: 1024px){
