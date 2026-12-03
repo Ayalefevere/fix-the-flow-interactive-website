@@ -163,9 +163,11 @@ body:has(nav.is-open) main {
     pointer-events: none; 
 }
 
-body:has(nav.is-open) {
+/* De padding van de header veranderd als dit aanstaat, dus daarom maar uit even. 
+Maar dit moet wel in de website dat je niet kan scrollen als nav open is.  */
+/* body:has(nav.is-open) {
   overflow: hidden;
-}
+} */
 
 /* Zorgt ervoor de sluit button voor hamburger menu niet zichtbaar is, maar als nav open is, dan is die zichtbaar en hamburger menu icon is dan verborgen */
 .sluit-button {
