@@ -323,6 +323,14 @@ h1 {
         }   
     }
 
+    input::placeholder {
+        font-size: 16px;
+
+        @media (min-width: 1024px) {
+            font-size: 18px;
+        }  
+    }
+
    input[type="search"] {
         color: var(--dark-accent);
         font-family: "Quantico", Arial, Helvetica, sans-serif;
