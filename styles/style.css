@@ -121,7 +121,6 @@ header {
         font-size: 16px;
         border: transparent;
         text-decoration: none;
-        font-family: "Quantico", Arial, Helvetica, sans-serif;
         font-weight: bold;
 
         &:hover, 
@@ -215,8 +214,7 @@ nav {
         cursor: pointer;
         margin-top: 30px;
         font-size: 16px;
-        font-family: "Quantico", Arial, Helvetica, sans-serif;
-        font-weight: 700;
+        font-weight: bold;
 
         &:hover {
             color: var(--color-neutral-light);
@@ -229,7 +227,6 @@ nav {
         flex-direction: column;
 
         .kopje {
-            font-family: "Quantico", Arial, Helvetica, sans-serif;
             font-weight: bold;
             color: var(--color-interactive-light);
             margin-bottom: 0;
@@ -240,14 +237,11 @@ nav {
         .tussenkopje {
             color: var(--color-neutral-light);
             font-weight: normal;
-            font-family: "Quantico", Arial, Helvetica, sans-serif;
         }
 
         a, a:visited {
             text-decoration: none;
             font-size: 20px;
-            font-family: "Quantico", Arial, Helvetica, sans-serif;
-            font-weight: bold;
             text-align: start;
 
             &:hover {
@@ -336,7 +330,6 @@ h1 {
         display: flex;
         align-items: center;
         color: var(--dark-accent);
-        font-family: "Quantico", Arial, Helvetica, sans-serif;
         font-weight: 700;
 
         @media (min-width: 1024px) {
@@ -354,7 +347,6 @@ h1 {
 
    input[type="search"] {
         color: var(--dark-accent);
-        font-family: "Quantico", Arial, Helvetica, sans-serif;
         font-weight: 100;
         margin-left: 5px;
     } 
