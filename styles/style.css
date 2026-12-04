@@ -203,7 +203,7 @@ nav {
     z-index: 1;
     
     translate: 100% 0%;
-    transition: translate .3s;
+    transition: translate .5s;
 
     &.is-open {
         translate: 0% 0%;
