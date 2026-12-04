@@ -26,7 +26,3 @@ sluitbutton.addEventListener('click', function() {
     document.querySelector('nav').classList.remove('is-open')
 })
 
-
-
-// Even checken of het werkt zoals de button
-console.log()
