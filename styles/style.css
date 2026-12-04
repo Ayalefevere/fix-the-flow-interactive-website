@@ -161,8 +161,9 @@ button {
 }
 
 /* Zorgt ervoor dat de main geblurd word als er op hamburger menu is gedrukt dus als navigatie open is */
-body:has(nav.is-open) main {
-    filter: blur(5px);          
+body:has(nav.is-open) main,
+body:has(nav.is-open) footer {
+    filter: blur(5px);        
     transition: filter 0.3s ease;
     pointer-events: none; 
 }
@@ -256,6 +257,7 @@ nav {
         }
     }
 }
+
 
 /* MAIN */
 
@@ -738,8 +740,9 @@ h1 {
     }
 
 /* Zorgt ervoor dat de main geblurd word als er op filter icon is gedrukt dus als filters open is */
-body:has(:popover-open) main {
-  filter: blur(10px);
+body:has(:popover-open) main,
+body:has(:popover-open) footer {
+  filter: blur(5px);
   transition: filter 0.3s ease;
   pointer-events: none;
 }
