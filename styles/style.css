@@ -782,7 +782,7 @@ body:has(:popover-open) {
 }
 
 /* Filters layout voor op de mobile */
-#filter {
+.filter-popover {
     border: 1px solid var(--color-neutral-normal);
     padding: 2em 3em;
     z-index: 1;
