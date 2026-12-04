@@ -789,6 +789,7 @@ body:has(:popover-open) {
     width: auto;
     overflow-y: auto;
     overscroll-behavior: contain;
+    pointer-events: auto;
 
     .close-button {
         position: relative;
