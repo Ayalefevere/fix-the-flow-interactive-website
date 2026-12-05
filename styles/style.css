@@ -278,9 +278,9 @@ nav {
 /* Dit is voor het stukje met de pagina's bovenaan */
 .paginas {
     font-family: "Yrsa", 'Times New Roman', Times, serif;
-    margin-top: 50px;
     font-size: 16px;
     color: var(--dark-accent);
+    margin: 0;
 
     a, a:visited {
         font-family: "Yrsa", 'Times New Roman', Times, serif;
