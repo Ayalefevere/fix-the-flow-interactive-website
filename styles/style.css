@@ -262,18 +262,79 @@ nav {
 
 /* MAIN */
 
-/* Tijdelijk voor op de home pagina */
-.tijdelijk, .tijdelijk:visited {
-    display: none;
+
+/* HOME PAGINA */
+
+.home-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
 
     @media (min-width: 1024px) {
-    display: block;
-    font-family: "Yrsa", 'Times New Roman', Times, serif;
-    color: var(--dark-accent);
-    text-decoration: underline;
-    font-size: 16px;
+        flex-direction: row-reverse;
+        gap: 100px;
+    }
+
+    .intro-foto {
+        width: 270px;
+        height: auto;
+
+        @media (min-width: 1024px) {
+            width: 469px;
+            height: auto;
+        }
+    }
+
+    .intro-left {
+        margin: 0;
+
+    .home-h1 {
+        text-align: center;
+        margin-top: 0;
+
+        @media (min-width: 1024px) {
+            text-align: left;
+        }
+    }
+
+    p { 
+        font-family: "Yrsa", 'Times New Roman', Times, serif;
+        margin-bottom: 50px;
+        margin-top: 0;
+
+        span {
+            font-weight: bold;
+            font-family: "Yrsa", 'Times New Roman', Times, serif;
+        }
+    }
+
+    .home-button-mobile {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--color-interactive-light);
+        color: var(--dark-accent);
+        width: 230px;
+        height: 60px;
+        font-size: 16px;
+        text-decoration: none;
+        font-weight: bold;
+        margin-bottom: 50px;
+
+        &:hover {
+            background-color: var(--dark-accent);;
+            color: var(--color-interactive-light);
+            transition: background-color 0.5s ease;
+        }
+
+        @media (min-width: 1024px) {
+            margin-bottom: 0;
+        }
+    }
     }
 }
+
 
 /* Dit is voor het stukje met de pagina's bovenaan */
 .paginas {
