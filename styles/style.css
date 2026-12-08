@@ -214,7 +214,7 @@ body:has(.navmobile.is-open) .hamburger-button {
         translate: 0% 0%;
     }
     
-    .button {
+    .materiaal-indienen {
         display: block;
         width: 180px;
         height: 55px;
