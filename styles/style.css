@@ -145,6 +145,7 @@ header {
     cursor: pointer;
     padding: 0;
     display: block;
+    outline: none;
 
     &:hover {
         transform: translateY(-2px); 
@@ -187,6 +188,9 @@ Maar dit moet wel in de website dat je niet kan scrollen als nav open is.  */
 
 body:has(.navmobile.is-open) .sluit-button {
   display: block;
+  outline: none;
+  border: none;
+  background-color: transparent;
 }
 
 body:has(.navmobile.is-open) .hamburger-button {
