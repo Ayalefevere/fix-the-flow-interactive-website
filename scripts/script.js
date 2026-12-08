@@ -4,11 +4,12 @@
 
 
     // 1. Selecteer de button waarmee ik mijn navigatiemenu open
-    const button = document.querySelector('button')
     const nav = document.querySelector('nav')
+    const hamburgerMenu = document.querySelector('.hamburger-button')
 
     // 2. Iemand klikt op de hamburger menu button
     button.addEventListener('click', function() {
+    hamburgerMenu.addEventListener('click', function() {
 
     // 3. De class van mijn <nav> verandert zodat de navigatiemenu zichtbaar wordt
         nav.classList.add('is-open')

@@ -139,7 +139,7 @@ header {
 }
 
 /* Hamburger menu icon op mobile */
-button {
+.hamburger-button {
     background-color: transparent;
     border: none;
     cursor: pointer;
@@ -189,7 +189,7 @@ body:has(nav.is-open) .sluit-button {
   display: block;
 }
 
-body:has(nav.is-open) button {
+body:has(nav.is-open) .hamburger-button {
   display: none;
 }
 
