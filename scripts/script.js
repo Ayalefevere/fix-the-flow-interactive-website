@@ -4,15 +4,14 @@
 
 
     // 1. Selecteer de button waarmee ik mijn navigatiemenu open
-    const nav = document.querySelector('nav')
     const hamburgerMenu = document.querySelector('.hamburger-button')
+    const navMobile = document.querySelector('.navmobile')
 
     // 2. Iemand klikt op de hamburger menu button
-    button.addEventListener('click', function() {
     hamburgerMenu.addEventListener('click', function() {
 
     // 3. De class van mijn <nav> verandert zodat de navigatiemenu zichtbaar wordt
-        nav.classList.add('is-open')
+        navMobile.classList.add('is-open')
     })
 
 
@@ -25,6 +24,6 @@
     sluitButton.addEventListener('click', function() {
 
     // 3. De class van mijn <nav> verandert zodat de navigatiemenu weer verborgen wordt
-        nav.classList.remove('is-open')
+        navMobile.classList.remove('is-open')
     })
 

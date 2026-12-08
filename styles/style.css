@@ -162,8 +162,8 @@ header {
 }
 
 /* Zorgt ervoor dat de main geblurd word als er op hamburger menu is gedrukt dus als navigatie open is */
-body:has(nav.is-open) main,
-body:has(nav.is-open) footer {
+body:has(.navmobile.is-open) main,
+body:has(.navmobile.is-open) footer {
     filter: blur(5px);        
     transition: filter 0.3s ease;
     pointer-events: none; 
@@ -185,16 +185,16 @@ Maar dit moet wel in de website dat je niet kan scrollen als nav open is.  */
     }
 }
 
-body:has(nav.is-open) .sluit-button {
+body:has(.navmobile.is-open) .sluit-button {
   display: block;
 }
 
-body:has(nav.is-open) .hamburger-button {
+body:has(.navmobile.is-open) .hamburger-button {
   display: none;
 }
 
 /* Navigatiemenu op mobile */
-nav {
+.navmobile {
     background-color: var(--dark-accent);
     position: fixed;
     inset: 70px 0px 0px 120px;
