@@ -384,6 +384,11 @@ h1 {
     }
 }
 
+.searchandfilter {
+    display: flex;
+    gap: 20px;
+}
+
 /* Dit is voor de hele search balk */
 .search {
     width: 100%;
