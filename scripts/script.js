@@ -40,6 +40,6 @@
     // 3. De class van mijn <filters> verandert zodat de navigatiemenu zichtbaar wordt
         const filters = document.querySelector('.filtersdesktop')
 
-        filters.classList.toggle('filters-open')
+        filters.classList.toggle('filters-close')
     })
 
