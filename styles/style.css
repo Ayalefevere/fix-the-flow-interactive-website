@@ -393,6 +393,10 @@ h1 {
     padding: 15px;
     border: 1px solid var(--dark-accent);
 
+    @media (min-width: 768px) {
+        width: 90%;
+    }
+
     /* Dit is de zoekbalk waar je kunt typen */
     input, label {
         font-size: 18px;
