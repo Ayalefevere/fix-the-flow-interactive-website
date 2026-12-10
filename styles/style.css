@@ -660,6 +660,7 @@ h1 {
             flex-direction: column;
             min-width: 0;
             border-bottom: 4px solid transparent;
+            color: transparent;
 
             &:hover:not(.geenhover) {
                background-color: var(--categorie-hover);
