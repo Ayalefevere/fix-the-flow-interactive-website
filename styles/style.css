@@ -180,6 +180,11 @@ Maar dit moet wel in de website dat je niet kan scrollen als nav open is.  */
 .sluit-button {
     display: none;
 
+    &:hover {
+        transform: translateY(-2px); 
+        transition: transform 0.2s ease;
+    }
+
     img {
         width: 25px;
         height: auto;
