@@ -179,6 +179,10 @@ Maar dit moet wel in de website dat je niet kan scrollen als nav open is.  */
 /* Zorgt ervoor de sluit button voor hamburger menu niet zichtbaar is, maar als nav open is, dan is die zichtbaar en hamburger menu icon is dan verborgen */
 .sluit-button {
     display: none;
+    outline: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
 
     &:hover {
         transform: translateY(-2px); 
@@ -193,9 +197,6 @@ Maar dit moet wel in de website dat je niet kan scrollen als nav open is.  */
 
 body:has(.navmobile.is-open) .sluit-button {
   display: block;
-  outline: none;
-  border: none;
-  background-color: transparent;
 }
 
 body:has(.navmobile.is-open) .hamburger-button {
