@@ -972,6 +972,11 @@ footer {
         width: 45px;
         height: 45px;
 
+        &:hover {
+            transform: translateY(-2px); 
+            transition: transform 0.2s ease;
+        }
+
         img {
             width:25px;
             height: 25px;
