@@ -487,12 +487,16 @@ h1 {
 .filtersdesktop {
     display: none;
 
-    @media (min-width: 768px) {
+    @media (min-width: 768px) {       
+        display: none;
+
+        &.filters-open {
         display: flex;
         flex-wrap: wrap;
         margin-top: 50px;
         column-gap: 80px;
         margin-left: 20px;
+        }
     }
 }
 

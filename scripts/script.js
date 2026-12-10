@@ -27,3 +27,19 @@
         navMobile.classList.remove('is-open')
     })
 
+
+
+// Dit is voor het openen & sluiten van de filters voor de tekenmethodes op desktop
+
+    // 1. Selecteer de button waarmee ik de filters open
+    const filtersbutton = document.querySelector('.filterbuttondesktop')
+
+    // 2. Iemand klikt op de filter button
+    filtersbutton.addEventListener('click', function() {
+
+    // 3. De class van mijn <filters> verandert zodat de navigatiemenu zichtbaar wordt
+        const filters = document.querySelector('.filtersdesktop')
+
+        filters.classList.toggle('filters-open')
+    })
+
