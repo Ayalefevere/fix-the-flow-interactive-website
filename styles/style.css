@@ -1023,6 +1023,7 @@ footer {
                 fill: var(--color-interactive-light);
                 width: 25px;
                 height: auto;
+                display: block;
             }
 
             .icon-open {
