@@ -618,6 +618,7 @@ h1 {
                 gap: 30px;
             }
 
+
         p {
             padding: 20px;
             margin: 0;
@@ -677,7 +678,7 @@ h1 {
                 mix-blend-mode: multiply;
 
                 @media (min-width: 1024px) {
-                    aspect-ratio: 9/8;        
+                    aspect-ratio: 9/8;   
                 }
             }
 
@@ -878,8 +879,8 @@ body:has(:popover-open) {
     }
 
     &:hover {
-    transform: translateY(-2px); 
-    transition: transform 0.2s ease;
+        transform: translateY(-2px); 
+        transition: transform 0.2s ease;
     }
 
     img {
@@ -920,7 +921,6 @@ body:has(:popover-open) {
         gap: 1em;
     }
 }
-
 
 /* FOOTER */
 
