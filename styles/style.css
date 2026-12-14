@@ -635,6 +635,10 @@ h1 {
             gap: 20px;
             align-items: start;
 
+            @media (min-width: 768px){
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+
             @media (min-width: 1024px){
                 grid-template-columns: 1fr 1fr 1fr 1fr;
                 gap: 30px;
@@ -654,12 +658,16 @@ h1 {
             font-weight: bold;
             margin-bottom: 5px;
 
-            @media (min-width: 1024px){
-                justify-content: center;
-                height: 290px;
-                font-size: 20px;
+            @media (min-width: 768px){
+                height: 270px;
+                font-size: 18px;
                 margin-bottom: 0px;
                 padding: 50px;
+            }
+
+            @media (min-width: 1024px){
+                height: 330px;
+                font-size: 20px;
             }
         }
 
@@ -743,98 +751,55 @@ h1 {
             border: 3px solid var(--color-theme-02-dark);
         }
 
-        .onderdeel:nth-child(7) {
-            grid-column: 1 / -1;
+        .onderdeel:nth-child(11) {
+            grid-column: 1 / -1;  
+            
+            @media (min-width: 768px){
+                grid-column: 2 / -1;
+            }   
 
             @media (min-width: 1024px){
                 grid-column: 3 / -1;
-                grid-row: span 2;
-
-                img {
-                    aspect-ratio: 1/1;
-                }
-            }
-        }
-
-        .onderdeel:nth-child(10) {
-            grid-column: 1 / -1;   
-
-            @media (min-width: 1024px){
-                grid-column: 1 / 3;
             }            
-        }
-
-        .onderdeel:nth-child(19) {
-            grid-column: 1 / -1;     
-            
-            @media (min-width: 1024px){
-                grid-column: 1 / 3;
-                grid-row: 6 / 8; 
-
-                img {
-                    aspect-ratio: 1/1;             
-                }            
-            }
         }
 
         .onderdeel:nth-child(22) {
-            grid-column: 1 / 3;          
+            grid-column: 1 / 3;    
             
+            @media (min-width: 768px){
+                grid-column: 2 / -1;
+            }  
+
             @media (min-width: 1024px){
-                grid-column: 3 / -1;
-                grid-row: 8 / 9;
+                grid-column: 1 / 3;
+                grid-row: 6 / 7;
             }               
         }
 
-        .onderdeel:nth-child(31) {
+        .onderdeel:nth-child(33) {
+        grid-column: 1 / -1;       
+
+            @media (min-width: 768px){
+                grid-column: 2 / -1;
+            }  
+        
+            @media (min-width: 1024px){
+                grid-column: 3 / -1;
+            }           
+        }
+
+        .onderdeel:nth-child(44) {  
             grid-column: 1 / -1; 
 
-            @media (min-width: 1024px){
-                grid-column: 3 / -1;
-                grid-row: span 2;
+            @media (min-width: 768px){
+                grid-column: 2 / -1;
+            }  
 
-                img {
-                    aspect-ratio: 1/1;
-                }           
-            }            
-        }
-
-        .onderdeel:nth-child(34) {
-        grid-column: 1 / -1;       
-        
             @media (min-width: 1024px){
                 grid-column: 1 / 3;
-            }           
-        }
-
-        .onderdeel:nth-child(43) {
-            grid-column: 1 / -1;  
-            
-            @media (min-width: 1024px){
-                grid-column: 1 / 3;
-                grid-row: 14 / 16;
-
-                img {
-                    aspect-ratio: 1/1;
-                }           
-            }            
-        }    
-
-        .onderdeel:nth-child(45) {           
-            @media (min-width: 1024px){
-                grid-column: 2 / 3;
-                grid-row: 16 / 17;
+                grid-row: 12 / 13;
             }           
         }         
-
-        .onderdeel:nth-child(46) {
-            grid-column: 1 / -1;         
-        
-            @media (min-width: 1024px){
-                grid-column: 3 / -1;
-                grid-row: 16 / 17;
-            }           
-        }
 
 /* Zorgt ervoor dat de main geblurd word als er op filter icon is gedrukt dus als filters open is */
 body:has(:popover-open) main,
