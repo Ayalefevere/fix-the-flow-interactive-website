@@ -622,10 +622,15 @@ h1 {
             justify-content: left;
             padding-left: 10px;  
 
+            @media (min-width: 768px){
+                font-size: 20px;
+                height: 45px;
+                padding-left: 20px; 
+            }
+
             @media (min-width: 1024px){
                 font-size: 24px;
                 height: 50px;
-                padding-left: 20px; 
             }
         }  
 
