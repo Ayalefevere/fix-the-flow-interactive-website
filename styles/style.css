@@ -388,6 +388,11 @@ h1 {
     color: var(--dark-accent);
     font-weight: bold;
     text-wrap: balance;
+    font-size: 32px;
+
+    @media (min-width: 768px) {
+        font-size: 40px;
+    }
 
     @media (min-width: 1024px) {
         font-size: 48px;
