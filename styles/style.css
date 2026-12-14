@@ -840,39 +840,6 @@ h1 {
             }           
         }
 
-    /* Ga ik waarschijnlijk NIET gebruiken dus daarom verborgen  */
-    /* Dit is de paginanummering zodat je naar meer methodes kan switchen        */
-    .paginanummer ul {
-        display: flex;
-        justify-content: center;
-        gap: 20px;
-        padding: 0;
-        margin-top: 50px;
-        width: 100%;
-        list-style: none;
-        font-size: 16px;
-    
-        /* Dit is voor de link dat je naar een andere pagina kan */
-        a, a:visited {
-            text-decoration: none;
-            color: var(--dark-accent);
-            font-size: 16px;
-
-            &:hover {
-                color: var(--dark-accent);
-                text-decoration: underline;
-                text-decoration-color: var(--dark-accent);
-                text-underline-offset: 1px;
-            }
-        }        
-
-        /* Voor de active pagina waar je nu op zit */
-        .activepage {
-            color:var(--dark-accent);
-            font-weight: bold;
-        }
-    }
-
 /* Zorgt ervoor dat de main geblurd word als er op filter icon is gedrukt dus als filters open is */
 body:has(:popover-open) main,
 body:has(:popover-open) footer {
