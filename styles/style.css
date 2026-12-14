@@ -1132,12 +1132,12 @@ footer {
 
         /* Voor de onderste 3 stukjes tekst - linkjes */
         .ondermenu {
-        list-style: none;
-        display: flex;
-        gap: 50px;
-        list-style: none;
-        padding-left: 0;
-        margin-left: 0;
+            list-style: none;
+            display: flex;
+            gap: 50px;
+            list-style: none;
+            padding-left: 0;
+            margin-left: 0;
 
         a, a:visited {
             text-decoration: none;
