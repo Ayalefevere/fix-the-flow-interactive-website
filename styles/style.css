@@ -419,20 +419,15 @@ h1 {
 
     /* Dit is de zoekbalk waar je kunt typen */
     input, label {
-        font-size: 18px;
         outline: none;
         border: none;
-        flex-grow:1;
+        flex-grow: 1;
         background-color: var(--light-accent);
         width: 100%;
         display: flex;
         align-items: center;
         color: var(--dark-accent);
-        font-weight: 700;
-
-        @media (min-width: 1024px) {
-            font-size: 20px;
-        }   
+        font-weight: 700; 
     }
 
     input::placeholder {
