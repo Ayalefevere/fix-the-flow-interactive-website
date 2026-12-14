@@ -499,12 +499,10 @@ h1 {
 .filtersdesktop {
     display: none;
 
-    @media (min-width: 768px) {       
-        display: flex;
-        flex-wrap: wrap;
-        margin-top: 50px;
-        column-gap: 80px;
-        margin-left: 20px;
+    @media (min-width: 768px) {
+        display: block;
+        background-color: var(--dark-accent);
+
         p {
             padding: 20px 0px 0px 30px;
             color: var(--color-neutral-light);
@@ -554,7 +552,8 @@ h1 {
             font-family: "Yrsa", 'Times New Roman', Times, serif;
 
             @media (min-width: 768px) {
-                font-size: 16px;
+                font-size: 18px;
+                color: var(--color-neutral-light);
             }
         }
 
