@@ -170,6 +170,10 @@ body:has(.navmobile.is-open) footer {
     filter: blur(5px);        
     transition: filter 0.3s ease;
     pointer-events: none; 
+
+    @media (min-width: 1024px) {
+        filter: blur(0px);
+    }
 }
 
 /* De padding van de header veranderd als dit aanstaat, dus daarom maar uit even. 
@@ -199,7 +203,11 @@ body:has(nav.is-open) {
 }
 
 body:has(.navmobile.is-open) .sluit-button {
-  display: block;
+    display: block;
+
+    @media (min-width: 1024px) {
+        display: none;
+    }
 }
 
 body:has(.navmobile.is-open) .hamburger-button {
@@ -221,6 +229,10 @@ body:has(.navmobile.is-open) .hamburger-button {
 
     &.is-open {
         translate: 0% 0%;
+    }
+
+    @media (min-width: 1024px) {
+        display: none;
     }
     
     .materiaal-indienen {
