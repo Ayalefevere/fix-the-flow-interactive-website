@@ -580,13 +580,12 @@ h1 {
         }
         
         span {
-            color: var(--dark-accent);
-            font-size: 14px;
+            color: var(--color-neutral-light);
+            font-size: 16px;
             font-family: "Yrsa", 'Times New Roman', Times, serif;
 
             @media (min-width: 768px) {
                 font-size: 18px;
-                color: var(--color-neutral-light);
             }
         }
 
@@ -851,7 +850,7 @@ body:has(:popover-open) {
 
 /* Filters layout voor op de mobile */
 .filter-popover {
-    border: 1px solid var(--color-neutral-normal);
+    background-color: var(--dark-accent);
     padding: 2em 3em;
     inset: 8% 0 0 0;
     width: auto;
@@ -1121,5 +1120,3 @@ footer {
         }
     }
 }
-
-
