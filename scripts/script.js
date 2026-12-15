@@ -41,5 +41,6 @@
         const filters = document.querySelector('.filtersdesktop')
 
         filters.classList.toggle('filters-close')
+        filtersbutton.classList.toggle('filters-close')
     })
 

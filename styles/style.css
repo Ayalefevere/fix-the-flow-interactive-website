@@ -484,17 +484,35 @@ h1 {
         cursor: pointer;
     }
 
-    &:hover {
-        transform: translateY(-2px); 
-        transition: transform 0.2s ease;
-    }
-
-    img {
+    .filters-icon-open,
+    .filters-icon-close {
         width: 35px;
         height: 35px;
+
+        &:hover {
+            transform: translateY(-2px); 
+            transition: transform 0.2s ease;
+        }
+    }
+
+    .filters-icon-open {
+        display: block;
+    }
+
+    .filters-icon-close {
+        display: none;
+    }
+
+    &.filters-close {
+        .filters-icon-close {
+            display: block;
+        }
+
+        .filters-icon-open {
+            display: none;
+        }
     }
 }
-
 
 /* Filters layout op desktop */
 .filtersdesktop {
@@ -514,6 +532,7 @@ h1 {
             display: none;
         }
     }
+
 
     .tekenmethodesfilters {
 
