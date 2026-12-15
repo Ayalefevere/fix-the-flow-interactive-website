@@ -402,7 +402,7 @@ h1 {
 
 .searchandfilter {
     display: flex;
-    gap: 30px;
+    justify-content: space-between;
 }
 
 /* Dit is voor de hele search balk */
