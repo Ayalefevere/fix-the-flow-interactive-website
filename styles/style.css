@@ -823,9 +823,13 @@ h1 {
 /* Zorgt ervoor dat de main geblurd word als er op filter icon is gedrukt dus als filters open is */
 body:has(:popover-open) main,
 body:has(:popover-open) footer {
-  filter: blur(5px);
-  transition: filter 0.3s ease;
-  pointer-events: none;
+    filter: blur(5px);
+    transition: filter 0.3s ease;
+    pointer-events: none;
+
+    @media (min-width: 1024px) {
+        filter: blur(0px);
+    }
 }
 
 body:has(:popover-open) {
@@ -871,6 +875,10 @@ body:has(:popover-open) {
     overflow-y: auto;
     overscroll-behavior: contain;
     pointer-events: auto;
+
+    @media (min-width: 1024px) {
+        display: none;
+    }
 
     .close-button {
         position: relative;
