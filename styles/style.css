@@ -42,7 +42,7 @@ header {
     z-index: 1;
     margin-bottom: 50px;
 
-    @media (min-width: 1024px){
+    @media (min-width: 1100px){
         height: 100px;
         border-bottom: 1px solid var(--color-neutral-normal);
     }    
@@ -55,7 +55,7 @@ header {
     }
 
     /* Dit is voordat het logo en navigatiemenu naast elkaar zit*/
-    @media (min-width: 1024px) {
+    @media (min-width: 1100px) {
         display: flex;
     }
 
@@ -63,14 +63,14 @@ header {
         height: auto;
         width: 50px;
 
-        @media (min-width: 1024px){
+        @media (min-width: 1100px){
             height: auto;
             width: 80px;
         }
     }
     
     /* Voor de styling van de navigatie menu op desktop */
-    @media (min-width: 1024px) {
+    @media (min-width: 1100px) {
     .navdesktop {
         display: flex;
         gap: 60px;
@@ -86,7 +86,7 @@ header {
         gap: 5px;
         font-size: 16px;
 
-        @media (min-width: 1024px){
+        @media (min-width: 1100px){
             font-size: 18px;
         }
     }
@@ -104,7 +104,7 @@ header {
     display: flex;
     gap: 20px;
 
-    @media (min-width: 1024px) {
+    @media (min-width: 1100px) {
         align-items: center;
         gap: 30px;
     }
@@ -121,7 +121,7 @@ header {
     .materiaal-indienen-desktop {
     display: none;
 
-    @media (min-width: 1024px){
+    @media (min-width: 1100px){
         display: flex;
         align-items: center;
         justify-content: center;
@@ -163,7 +163,7 @@ header {
         height: 25px;
     }
 
-    @media (min-width: 1024px){
+    @media (min-width: 1100px){
         display: none;
     }
 }
@@ -175,7 +175,7 @@ body:has(.navmobile.is-open) footer {
     transition: filter 0.3s ease;
     pointer-events: none; 
 
-    @media (min-width: 1024px) {
+    @media (min-width: 1100px) {
         filter: blur(0px);
     }
 }
@@ -209,7 +209,7 @@ body:has(nav.is-open) {
 body:has(.navmobile.is-open) .sluit-button {
     display: block;
 
-    @media (min-width: 1024px) {
+    @media (min-width: 1100px) {
         display: none;
     }
 }
@@ -235,7 +235,7 @@ body:has(.navmobile.is-open) .hamburger-button {
         translate: 0% 0%;
     }
 
-    @media (min-width: 1024px) {
+    @media (min-width: 1100px) {
         display: none;
     }
     
