@@ -951,10 +951,6 @@ footer {
         margin-top: 100px;
     }
 
-    @media (min-width: 1024px){
-        padding-top: 100px;
-    }
-
     /* Dit is de bovenkant van de footer met logo en social icons */
     .footerbovenkant {
         display: flex;
