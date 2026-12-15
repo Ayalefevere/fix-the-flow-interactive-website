@@ -257,6 +257,14 @@ body:has(.navmobile.is-open) .hamburger-button {
             font-size: 20px;
         }
 
+        .kop {
+            font-weight: bold;
+            color: var(--color-interactive-light);
+            margin-bottom: 0;
+            margin-top: 20px;
+            font-size: 22px;
+        }
+
         .tussenkopje {
             color: var(--color-neutral-light);
             font-weight: normal;
