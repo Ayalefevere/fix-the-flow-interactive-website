@@ -521,8 +521,6 @@ h1 {
             display: flex;
             flex-wrap: wrap;
             column-gap: 100px;
-            border: 1px solid var(--dark-accent);
-            border-top: transparent;
             padding: 20px 30px 15px 40px;
             margin-left: 0;
         }
@@ -563,14 +561,14 @@ h1 {
             font-size: 13px;
             text-align: center;
             justify-items: center;
-            border: 1px solid transparent;
             padding: 10px;
+            border-bottom: 3px solid transparent;
         }
 
         a:hover {
             transform: translateY(-2px); 
             transition: transform 0.2s ease;
-            border: 1px solid var(--lightdark-accent);
+            border-bottom: 3px solid var(--color-neutral-light);
             padding: 10px;
         }
     }
