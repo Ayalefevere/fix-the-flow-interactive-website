@@ -96,8 +96,6 @@ header {
     }
     }
 }
-
-
 .rightheader {
     display: flex;
     gap: 20px;
@@ -105,17 +103,17 @@ header {
     @media (min-width: 1024px) {
         align-items: center;
         gap: 30px;
-    }    
+    }
     
     .headericon {
         height: 25px;
 
-    &:hover {
-        transform: translateY(-2px); 
-        transition: transform 0.2s ease;
-    }  
+        &:hover {
+            transform: translateY(-2px); 
+            transition: transform 0.2s ease;
+        }  
     }
-
+    
     .materiaal-indienen-desktop {
     display: none;
 
