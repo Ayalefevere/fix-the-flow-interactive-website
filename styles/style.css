@@ -269,6 +269,13 @@ body:has(.navmobile.is-open) .hamburger-button {
 
             &:hover {
                 text-decoration: underline;
+                text-underline-offset: 2px;
+            }
+
+            &.active {
+                text-decoration: underline;
+                text-underline-offset: 2px;
+                text-decoration-color: var(--color-interactive-dark);
             }
         }
     }
