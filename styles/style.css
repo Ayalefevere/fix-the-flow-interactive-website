@@ -502,11 +502,11 @@ h1 {
         height: 70px;
         background-color: var(--dark-accent);
         border: none;
-        border-radius: 50px;
         display: flex;
         justify-content: center;
         align-items: center;
         cursor: pointer;
+        padding: 0;
     }
 
     .filters-icon-open,
@@ -833,7 +833,6 @@ body:has(:popover-open) {
     height: 70px;
     background-color: var(--dark-accent);
     border: none;
-    border-radius: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
