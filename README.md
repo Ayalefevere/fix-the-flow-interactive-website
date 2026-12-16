@@ -14,7 +14,7 @@ Begin de Readme met een korte uitleg over de opdracht. Hier kan je ook schrijven
 
 De opdracht is om een website te ontwerpen en te maken voor de opdrachtgever met de bestaande huisstijl. De opdrachtgeever is Charley Muhren. De vraag van de opdrachtgever is, maak een redesign van de huidige website op basis van de prototype in Figma. 
 
-* [Website link](https://ayalefevere.github.io/fix-the-flow-interactive-website/)
+* [Website live link](https://ayalefevere.github.io/fix-the-flow-interactive-website/)
 
 
 ## Beschrijving
@@ -23,7 +23,7 @@ De opdracht is om een website te ontwerpen en te maken voor de opdrachtgever met
 <!-- Voeg een link toe naar Github Pages 🌐-->
 <!--   Bij 'Beschrijving' komt te staan hoe je project er uit ziet, hoe het werkt en wat je er mee kan. Beschrijf hier de features waar je feedback op wil en voeg ook screenshots toe.   -->
 
-Dit is de website design van de Visual Thinking. Op de website kunnen studenten en docenten leren om hun gedachten en doelen te verbeelden. De website bestaat uit 3 pagina's: home, tekenmethodes en subpagina van een tekenmethode. De home pagina hoeft niet uitgewerkt worden, maar heb wel een beetje inhoud op de pagina gezet. Op de tekenmethodes pagina kun je op tekenmethode drukken om naar een subpagina ervan te gaan en dan kun je de methodes bekijken. De website is responsive voor mobile, tablet en desktop. 
+Dit is de website design van de Visual Thinking. Op de website kunnen studenten en docenten leren om hun gedachten en doelen te verbeelden. De website bestaat uit 3 pagina's: home, tekenmethodes en subpagina van een tekenmethode. De home pagina hoeft niet uitgewerkt worden, maar heb wel een beetje inhoud op de pagina gezet. Op de tekenmethodes pagina kun je op een tekenmethode klikken om naar een subpagina te gaan en dan kun je de methodes bekijken. De website is responsive voor mobile, tablet en desktop. 
 
 
 ## Hamburger menu mobile interactie
@@ -45,12 +45,13 @@ Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken
 <img width="408" height="750" alt="Website design mobile 16-12 (4)" src="https://github.com/user-attachments/assets/2c7da12a-7c6e-4518-8a0d-315f7c2e43ad" />
 <img width="405" height="747" alt="Website design mobile 16-12 (5)" src="https://github.com/user-attachments/assets/766fac3b-16d0-4ef4-93d7-42bbefe13bd7" />
 
+* [Website live link](https://ayalefevere.github.io/fix-the-flow-interactive-website/)
 
 ## Filters desktop interactie
 
 > "User Story: Als gebruiker wil ik met de filterbutton de filters kunnen tonen of verbergen op desktop"
 
-Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van een tekenmethode. Je kunt de filters verbergen en weer tonen met de filter button. Als je op tekenmethode: "Leren over jezelf en reflecteren" dan ga je naar de subpagina en zie je alle methodes die daar onder vallen.
+Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van een tekenmethode. Je kunt de filters verbergen en weer tonen met de filter button. Als je op tekenmethode: "Leren over jezelf en reflecteren" dan ga je naar de subpagina en zie je alle methodes die daar onder vallen. De filters staan standaard open zodat je makkelijk ziet dat je naar een subpagina kunt gaan en niet eerst moet drukken op de button.
 
 **Ontwerpkeuze**
 * De filters achtergrondkleur is donkerblauw, omdat het anders allemaal zo wit is op de websitepagina en het valt dan beter op.
@@ -65,10 +66,15 @@ Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van 
 
 <img width="1896" height="858" alt="Website design desktop 16-12 (5)" src="https://github.com/user-attachments/assets/f8ae0872-8d97-4943-9f7d-29236df9a300" />
 
-
+* [Website live link](https://ayalefevere.github.io/fix-the-flow-interactive-website/)
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
+
+**Hamburger menu**
+Voor de hamburger menu gebruik ik translate om hem standaard
+
+
 
 ## Bronnen
 Figma prototype:
