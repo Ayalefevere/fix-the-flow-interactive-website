@@ -12,7 +12,7 @@ Ontwerp en maak een interactieve website voor een opdrachtgever.
 
 Begin de Readme met een korte uitleg over de opdracht. Hier kan je ook schrijven waar je feedback op wil, welke feature wil je dat de opdrachtgever bekijkt?-->
 
-De opdracht is om een website te ontwerpen en te maken voor de opdrachtgever met de bestaande huisstijl. De opdrachtgeever is Charley Muhren. De vraag van de opdrachtgever is, maak een redesign van de huidige website op basis van de prototype in Figma. 
+De opdracht is om een interactieve website te ontwerpen en te maken voor de opdrachtgever met de bestaande huisstijl. De opdrachtgever is Charley Muhren. De vraag van de opdrachtgever is, maak een redesign van de huidige website op basis van de prototype in Figma. 
 
 * [Website live link](https://ayalefevere.github.io/fix-the-flow-interactive-website/)
 
@@ -23,14 +23,14 @@ De opdracht is om een website te ontwerpen en te maken voor de opdrachtgever met
 <!-- Voeg een link toe naar Github Pages 🌐-->
 <!--   Bij 'Beschrijving' komt te staan hoe je project er uit ziet, hoe het werkt en wat je er mee kan. Beschrijf hier de features waar je feedback op wil en voeg ook screenshots toe.   -->
 
-Dit is de website design van de Visual Thinking. Op de website kunnen studenten en docenten leren om hun gedachten en doelen te verbeelden. De website bestaat uit 3 pagina's: home, tekenmethodes en subpagina van een tekenmethode. De home pagina hoeft niet uitgewerkt worden, maar heb wel een beetje inhoud op de pagina gezet. Op de tekenmethodes pagina kun je op een tekenmethode klikken om naar een subpagina te gaan en dan kun je de methodes bekijken. De website is responsive voor mobile, tablet en desktop. 
+Dit is de website van de Visual Thinking. Op de website kunnen studenten en docenten leren om hun gedachten en doelen te verbeelden. De website bestaat uit 3 pagina's: home, tekenmethodes en subpagina van een tekenmethode. Op de tekenmethodes pagina kun je op een tekenmethode klikken om naar een subpagina te gaan en dan kun je de methodes bekijken. De website is responsive voor mobile, tablet en desktop. 
 
 
 ## Hamburger menu mobile interactie
 
 > "User Story: Als gebruiker wil ik met de hamburger menu knop makkelijk kunnen navigeren op de website op de mobile"
 
-Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken. Als je erop klikt dan verschijnt de hamburger menu en kun je navigeren door de website heen. Op dit moment werkt alleen de home en tekenmethodes pagina link. In de navigatiemenu zie je op welke pagina je zit. Met de sluit button kun je de hamburger menu weer sluiten. 
+Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken. Als je erop klikt dan verschijnt de hamburger menu en kun je navigeren door de website heen. Alleen de home en tekenmethodes pagina link werkt. In de navigatiemenu zie je op welke pagina je zit. Met de sluit button kun je de hamburger menu weer sluiten. 
 
 **Ontwerpkeuze**
 * Ik heb gekozen voor een donkerblauwe achtergrond, omdat de rest van de pagina al wit is en zo valt het beter op.
@@ -51,12 +51,12 @@ Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken
 
 > "User Story: Als gebruiker wil ik met de filterbutton de filters kunnen tonen of verbergen op desktop"
 
-Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van een tekenmethode. Je kunt de filters verbergen en weer tonen met de filter button. Als je op tekenmethode: "Leren over jezelf en reflecteren" dan ga je naar de subpagina en zie je alle methodes die daar onder vallen. De filters staan standaard open zodat je makkelijk ziet dat je naar een subpagina kunt gaan en niet eerst moet drukken op de button.
+Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van een tekenmethode. Je kunt de filters verbergen en weer tonen met de filter button. Als je op tekenmethode: "Leren over jezelf en reflecteren" dan ga je naar de subpagina en zie je alle methodes die daarbij horen. De filters staan open als je de pagina opent, zodat je makkelijk ziet dat je naar een subpagina kunt gaan en niet eerst moet drukken op de button.
 
 **Ontwerpkeuze**
 * De filters achtergrondkleur is donkerblauw, omdat het anders allemaal zo wit is op de websitepagina en het valt dan beter op.
 * De filtericon verandert als je hem sluit of opent, zodat je daar ook kunt zien dat de filters open of dicht zijn.
-* Als je over een tekenmethode in de filter hovert, dan verschijnt er een stroke onder.
+* Als je over een tekenmethode in de filters hovert, dan verschijnt er een stroke onder.
 
 ### Filters open
 
@@ -72,7 +72,8 @@ Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van 
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
 
 **Hamburger menu**
-Voor de hamburger menu gebruik ik translate om hem standaard
+Voor de hamburger menu gebruik ik translate om hem uit beeld te hebben en in beeld te hebben.
+
 
 
 
