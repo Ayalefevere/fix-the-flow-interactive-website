@@ -26,7 +26,7 @@ De opdracht is om een website te ontwerpen en te maken voor de opdrachtgever met
 Dit is de website design van de Visual Thinking. Op de website kunnen studenten en docenten leren om hun gedachten en doelen te verbeelden. De website bestaat uit 3 pagina's: home, tekenmethodes en subpagina van een tekenmethode. De home pagina hoeft niet uitgewerkt worden, maar heb wel een beetje inhoud op de pagina gezet. Op de tekenmethodes pagina kun je op tekenmethode drukken om naar een subpagina ervan te gaan en dan kun je de methodes bekijken. De website is responsive voor mobile, tablet en desktop. 
 
 
-## Hamburger menu interactie
+## Hamburger menu mobile interactie
 
 > "User Story: Als gebruiker wil ik met de hamburger menu knop makkelijk kunnen navigeren op de website op de mobile"
 
@@ -46,6 +46,24 @@ Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken
 <img width="405" height="747" alt="Website design mobile 16-12 (5)" src="https://github.com/user-attachments/assets/766fac3b-16d0-4ef4-93d7-42bbefe13bd7" />
 
 
+## Filters desktop interactie
+
+> "User Story: Als gebruiker wil ik met de filterbutton de filters kunnen tonen of verbergen op desktop"
+
+Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van een tekenmethode. Je kunt de filters verbergen en weer tonen met de filter button. Als je op tekenmethode: "Leren over jezelf en reflecteren" dan ga je naar de subpagina en zie je alle methodes die daar onder vallen.
+
+**Ontwerpkeuze**
+* De filters achtergrondkleur is donkerblauw, omdat het anders allemaal zo wit is op de websitepagina en het valt dan beter op.
+* De filtericon verandert als je hem sluit of opent, zodat je daar ook kunt zien dat de filters open of dicht zijn.
+* Als je over een tekenmethode in de filter hovert, dan verschijnt er een stroke onder.
+
+### Filters open
+
+<img width="1892" height="863" alt="Website design desktop 16-12 (3)" src="https://github.com/user-attachments/assets/1702275a-d2f9-47ac-a90b-d39a7655c520" />
+
+### Filters dicht
+
+<img width="1896" height="858" alt="Website design desktop 16-12 (5)" src="https://github.com/user-attachments/assets/f8ae0872-8d97-4943-9f7d-29236df9a300" />
 
 
 
