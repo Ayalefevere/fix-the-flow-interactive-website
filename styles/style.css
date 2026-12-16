@@ -229,7 +229,10 @@ body:has(.navmobile.is-open) .hamburger-button {
     z-index: 1;
     
     translate: 100% 0%;
-    transition: translate .5s;
+
+    @media (prefers-reduced-motion: no-preference){
+        transition: translate .5s;
+    }
 
     &.is-open {
         translate: 0% 0%;
