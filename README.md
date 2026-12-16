@@ -1,4 +1,4 @@
-# Interactive Website
+# Website Visual Thinking
 
 Ontwerp en maak een interactieve website voor een opdrachtgever.
 
