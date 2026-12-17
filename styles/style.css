@@ -899,6 +899,12 @@ body:has(:popover-open) {
         display: none;
     }
 
+    p {
+        color: var(--color-neutral-light);
+        margin: 0;
+        margin-bottom: 20px;
+    }
+
     .close-button {
         position: relative;
         left: 90%;
