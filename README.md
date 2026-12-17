@@ -39,11 +39,11 @@ Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken
 * De achtergrond heeft een blur als de navigatiemenu open is, zodat het minder druk is. Dan focus je beter op de navigatiemenu en wordt je niet afgeleid.
 
 
-### Hamburger menu op de home pagina
+### Navigatie menu op de home pagina
 <img width="407" height="752" alt="Website design mobile 16-12 (1)" src="https://github.com/user-attachments/assets/48e26191-87d6-4666-9703-f8408a0dd042" />
 <img width="403" height="752" alt="Website design mobile 16-12 (2)" src="https://github.com/user-attachments/assets/4856541c-234a-44a7-aa5e-673153656495" />
 
-### Hamburger menu op de tekenmethodes pagina
+### Navigatie menu op de tekenmethodes pagina
 <img width="408" height="750" alt="Website design mobile 16-12 (4)" src="https://github.com/user-attachments/assets/2c7da12a-7c6e-4518-8a0d-315f7c2e43ad" />
 <img width="405" height="747" alt="Website design mobile 16-12 (5)" src="https://github.com/user-attachments/assets/766fac3b-16d0-4ef4-93d7-42bbefe13bd7" />
 
