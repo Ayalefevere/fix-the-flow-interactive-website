@@ -85,7 +85,7 @@ Beide interacties hebben een click event.
 
 ## Bronnen
 * [Figma prototype](https://www.figma.com/design/83aGEyjMG1HoAQ0oOn3OCg/Prototype-tekenmethodes---Visual-Thinking---Aya?node-id=2031-8168&t=3x5cBCVegfFrdAg4-1)
-* [Oude website](https://visualthinking.school/)
+* [Huidige website van Visual Thinking](https://visualthinking.school/)
 
 
 ## Licentie
