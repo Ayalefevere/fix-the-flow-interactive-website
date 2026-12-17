@@ -71,10 +71,14 @@ Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
 
-**Hamburger menu**
-Voor de hamburger menu gebruik ik translate om hem uit beeld te hebben en in beeld te hebben.
+**Navigatiemenu mobile**
+Voor de navigatiemenu op mobile gebruik ik translate en verander ik de X-as. Als je op hamburger menu drukt gaat die in beeld (0% 0%) en als je op de sluit button drukt gaat die uit beeld (100% 0%).
 
+**Filters desktop**
+Met de filterbutton kun je de filters verbergen en tonen. Om de filters te tonen gebruik ik display: block en om te verbergen display: none. In de filterbutton verandert de icon als je hem open hebt of dicht hebt.
 
+**JavaScript**
+Beide interacties hebben een click event.
 
 
 ## Bronnen
