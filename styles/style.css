@@ -846,7 +846,7 @@ body:has(:popover-open) footer {
     transition: filter 0.3s ease;
     pointer-events: none;
 
-    @media (min-width: 1024px) {
+    @media (min-width: 768px) {
         filter: blur(0px);
     }
 }
@@ -895,7 +895,7 @@ body:has(:popover-open) {
     overscroll-behavior: contain;
     pointer-events: auto;
 
-    @media (min-width: 1024px) {
+    @media (min-width: 768px) {
         display: none;
     }
 
