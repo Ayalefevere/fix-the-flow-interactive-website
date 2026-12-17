@@ -302,6 +302,7 @@ body:has(.navmobile.is-open) .hamburger-button {
                 text-decoration: underline;
                 text-underline-offset: 2px;
                 text-decoration-color: var(--color-interactive-dark);
+                font-weight: bold;
             }
         }
     }
