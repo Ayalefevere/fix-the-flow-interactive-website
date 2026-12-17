@@ -68,7 +68,7 @@ Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van 
 
 <img width="1896" height="858" alt="Website design desktop 16-12 (5)" src="https://github.com/user-attachments/assets/f8ae0872-8d97-4943-9f7d-29236df9a300" />
 
-* [Website live link](https://ayalefevere.github.io/fix-the-flow-interactive-website/)
+* [Website live link](https://ayalefevere.github.io/fix-the-flow-interactive-website/tekenmethodes.html)
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
