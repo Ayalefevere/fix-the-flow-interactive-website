@@ -55,7 +55,7 @@ Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken
 
 Op de tekenmethodes pagina kun je de filteren om naar een subpagina te gaan van een tekenmethode. Je kunt de filters verbergen en weer tonen met de filter button. Als je op tekenmethode: "Leren over jezelf en reflecteren" dan ga je naar de subpagina en zie je alle methodes die daarbij horen. De filters staan open als je de pagina opent, zodat je makkelijk ziet dat je naar een subpagina kunt gaan en niet eerst moet drukken op de button.
 
-**Ontwerpkeuze**
+**Ontwerpkeuzes**
 * De filters achtergrondkleur is donkerblauw, omdat het anders allemaal zo wit is op de websitepagina en het valt dan beter op.
 * De filtericon verandert als je hem sluit of opent, zodat je daar ook kunt zien dat de filters open of dicht zijn.
 * Als je over een tekenmethode in de filters hovert, dan verschijnt er een stroke onder.
