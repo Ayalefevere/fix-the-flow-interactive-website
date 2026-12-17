@@ -26,14 +26,16 @@ De opdracht is om een interactieve website te ontwerpen en te maken voor de opdr
 Dit is de website van de Visual Thinking. Op de website kunnen studenten en docenten leren om hun gedachten en doelen te verbeelden. De website bestaat uit 3 pagina's: home, tekenmethodes en subpagina van een tekenmethode. Op de tekenmethodes pagina kun je op een tekenmethode klikken om naar een subpagina te gaan en dan kun je de methodes bekijken. De website is responsive voor mobile, tablet en desktop. 
 
 
-## Hamburger menu mobile interactie
+## Navigatiemenu mobile interactie
 
 > "User Story: Als gebruiker wil ik met de hamburger menu knop makkelijk kunnen navigeren op de website op de mobile"
 
 Om te navigeren op mobile kun je in de header op het hamburger menu icon drukken. Als je erop klikt dan verschijnt de hamburger menu en kun je navigeren door de website heen. Alleen de home en tekenmethodes pagina link werkt. In de navigatiemenu zie je op welke pagina je zit. Met de sluit button kun je de hamburger menu weer sluiten. 
 
-**Ontwerpkeuze**
+**Ontwerpkeuzes**
 * Ik heb gekozen voor een donkerblauwe achtergrond, omdat de rest van de pagina al wit is en zo valt het beter op.
+* Gele kleur tekst voor de kopjes en pagina's waar 1 pagina van is, zodat het beter opvalt.
+* De witte kleur tekst voor de pagina's onder de kopjes zodat je ziet dat deze pagina's onder dat onderwerp vallen.
 * De achtergrond heeft een blur als de navigatiemenu open is, zodat het minder druk is. Dan focus je beter op de navigatiemenu en wordt je niet afgeleid.
 
 
