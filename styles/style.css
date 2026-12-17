@@ -931,6 +931,10 @@ body:has(:popover-open) {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
         gap: 1em;
+
+        @media (min-width: 550px){
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
     }
 }
 
